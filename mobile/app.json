@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "SYMPACT",
+    "slug": "sympact-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1A3A5C"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "bf.sympact.mobile"
+    },
+    "android": {
+      "package": "bf.sympact.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#1A3A5C"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "apiUrl": "http://localhost:5000/api"
+    }
+  }
+}
