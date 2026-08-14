@@ -60,17 +60,19 @@ export const ListeOffresScreen: React.FC = () => {
         </ScrollView>
       </View>
 
-      <ScrollView className="flex-1 px-6 py-6" contentContainerStyle={{ paddingBottom: 96, gap: 16 }}>
-        <Text className="text-sm text-textMuted font-medium mb-1">
+      <ScrollView className="flex-1 px-6 py-6" contentContainerStyle={{ paddingBottom: 96 }} contentContainerClassName="gap-4 md:flex-row md:flex-wrap">
+        <Text className="text-sm text-textMuted font-medium mb-1 w-full">
           {filteredOffres.length} offre{filteredOffres.length > 1 ? 's' : ''} trouvée{filteredOffres.length > 1 ? 's' : ''}
         </Text>
 
         {filteredOffres.map((offre) => (
-          <OffreCard key={offre.id} offre={offre} showScore onClick={() => navigate('DetailOffre', { offreId: offre.id })} />
+          <View key={offre.id} className="w-full md:w-[48%]">
+            <OffreCard offre={offre} showScore onClick={() => navigate('DetailOffre', { offreId: offre.id })} />
+          </View>
         ))}
 
         {filteredOffres.length === 0 && (
-          <View className="items-center justify-center py-10">
+          <View className="w-full items-center justify-center py-10">
             <View className="w-16 h-16 bg-gray-100 rounded-full items-center justify-center mb-4">
               <Search size={32} color="#9ca3af" />
             </View>

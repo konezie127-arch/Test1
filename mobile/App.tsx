@@ -8,6 +8,7 @@ import { AuthProvider, useAuth } from './src/context/AuthContext';
 import { NavProvider, useNav } from './src/context/NavContext';
 import { DataProvider } from './src/context/DataContext';
 import { BottomNavBar } from './src/components/BottomNavBar';
+import { Sidebar } from './src/components/Sidebar';
 
 import { SplashScreen } from './src/screens/SplashScreen';
 import { WelcomeScreen } from './src/screens/WelcomeScreen';
@@ -113,8 +114,13 @@ const AppContent = () => {
   };
 
   return (
-    <SafeAreaView className="flex-1 bg-bgLight" edges={['top', 'left', 'right']}>
-      <View className="flex-1">{renderScreen()}</View>
+    <SafeAreaView className="flex-1 bg-bgLight md:bg-slate-200" edges={['top', 'left', 'right']}>
+      <View className="flex-1 md:flex-row md:justify-center">
+        {showNav && <Sidebar />}
+        <View className="flex-1 md:flex-none md:w-full md:max-w-[640px] md:my-6 md:rounded-3xl md:shadow-xl md:overflow-hidden">
+          {renderScreen()}
+        </View>
+      </View>
       {showNav && <BottomNavBar />}
     </SafeAreaView>
   );

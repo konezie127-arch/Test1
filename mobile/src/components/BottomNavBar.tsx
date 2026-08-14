@@ -34,7 +34,7 @@ export const BottomNavBar: React.FC = () => {
     : null;
 
   return (
-    <View className="absolute bottom-0 left-0 right-0 bg-white border-t border-gray-100 px-6 py-3 flex-row justify-between items-center">
+    <View className="md:hidden absolute bottom-0 left-0 right-0 bg-white border-t border-gray-100 px-6 py-3 flex-row justify-between items-center">
       {tabs.map((tab) => {
         const Icon = tab.icon;
         const isActive = activeTabId === tab.id;

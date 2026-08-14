@@ -69,9 +69,11 @@ export const DashboardEntrepriseScreen: React.FC = () => {
           <Text className="text-orange text-xs font-semibold">Voir tout</Text>
         </View>
 
-        <View className="flex flex-col gap-4">
+        <View className="flex flex-col gap-4 md:flex-row md:flex-wrap">
           {topProfiles.map((profil) => (
-            <ProfilCard key={profil.id} profil={profil} matchScore={profil.matchScore} />
+            <View key={profil.id} className="w-full md:w-[48%]">
+              <ProfilCard profil={profil} matchScore={profil.matchScore} />
+            </View>
           ))}
         </View>
       </ScrollView>

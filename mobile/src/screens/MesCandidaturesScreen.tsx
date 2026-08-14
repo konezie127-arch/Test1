@@ -79,9 +79,12 @@ export const MesCandidaturesScreen: React.FC = () => {
         </ScrollView>
       </View>
 
-      <ScrollView className="flex-1 px-6 py-6" contentContainerStyle={{ paddingBottom: 96, gap: 16 }}>
+      <ScrollView
+        className="flex-1 px-6 py-6"
+        contentContainerStyle={{ paddingBottom: 96 }}
+        contentContainerClassName="gap-4 md:flex-row md:flex-wrap">
         {filteredCandidatures.length === 0 ? (
-          <View className="items-center justify-center py-10">
+          <View className="w-full items-center justify-center py-10">
             <View className="w-16 h-16 bg-gray-100 rounded-full items-center justify-center mb-4">
               <Building2 size={32} color="#9ca3af" />
             </View>
@@ -96,7 +99,7 @@ export const MesCandidaturesScreen: React.FC = () => {
               <Pressable
                 key={cand.id}
                 onPress={() => navigate('DetailOffre', { offreId: offre.id })}
-                className="bg-white rounded-2xl p-4 shadow-card flex flex-col gap-3">
+                className="w-full md:w-[48%] bg-white rounded-2xl p-4 shadow-card flex flex-col gap-3">
                 <View className="flex-row justify-between items-start">
                   <View>
                     <Text className="font-bold text-navy text-sm">{offre.poste}</Text>

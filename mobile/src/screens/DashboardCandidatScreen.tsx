@@ -60,9 +60,11 @@ export const DashboardCandidatScreen: React.FC = () => {
           </Pressable>
         </View>
 
-        <View className="flex flex-col gap-4">
+        <View className="flex flex-col gap-4 md:flex-row md:flex-wrap">
           {offres.map((offre) => (
-            <OffreCard key={offre.id} offre={offre} showScore onClick={() => navigate('DetailOffre', { offreId: offre.id })} />
+            <View key={offre.id} className="w-full md:w-[48%]">
+              <OffreCard offre={offre} showScore onClick={() => navigate('DetailOffre', { offreId: offre.id })} />
+            </View>
           ))}
         </View>
       </ScrollView>

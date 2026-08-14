@@ -56,9 +56,9 @@ export const DashboardFormateurScreen: React.FC = () => {
           <Text className="text-orange text-xs font-semibold">Voir tout</Text>
         </View>
 
-        <View className="flex flex-col gap-4">
+        <View className="flex flex-col gap-4 md:flex-row md:flex-wrap">
           {myFormations.map((formation) => (
-            <View key={formation.id} className="relative">
+            <View key={formation.id} className="relative w-full md:w-[48%]">
               <FormationCard formation={formation} onClick={() => navigate('FicheFormation', { formationId: formation.id })} />
               <View
                 className={`absolute top-3 right-3 px-2 py-1 rounded-md ${

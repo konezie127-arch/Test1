@@ -57,13 +57,15 @@ export const CatalogueFormationsScreen: React.FC = () => {
         </ScrollView>
       </View>
 
-      <ScrollView className="flex-1 px-6 py-6" contentContainerStyle={{ paddingBottom: 96, gap: 16 }}>
-        <Text className="text-sm text-textMuted font-medium mb-1">
+      <ScrollView className="flex-1 px-6 py-6" contentContainerStyle={{ paddingBottom: 96 }} contentContainerClassName="gap-4 md:flex-row md:flex-wrap">
+        <Text className="text-sm text-textMuted font-medium mb-1 w-full">
           {filteredFormations.length} formation{filteredFormations.length > 1 ? 's' : ''} trouvée{filteredFormations.length > 1 ? 's' : ''}
         </Text>
 
         {filteredFormations.map((formation) => (
-          <FormationCard key={formation.id} formation={formation} onClick={() => navigate('FicheFormation', { formationId: formation.id })} />
+          <View key={formation.id} className="w-full md:w-[48%]">
+            <FormationCard formation={formation} onClick={() => navigate('FicheFormation', { formationId: formation.id })} />
+          </View>
         ))}
       </ScrollView>
     </View>

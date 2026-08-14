@@ -50,6 +50,22 @@ Tu peux aussi passer l'URL via une variable d'environnement au lancement :
 EXPO_PUBLIC_API_URL=http://192.168.1.10:5000/api npx expo start
 ```
 
+### Utiliser l'app dans un navigateur (ordinateur)
+
+L'app est **responsive** : sur un écran large (ordinateur), elle bascule
+automatiquement sur une présentation adaptée — barre de navigation latérale
+au lieu de la barre du bas, contenu centré dans une carte, listes (offres,
+formations, profils, candidatures) affichées en grille à deux colonnes.
+
+```bash
+cd mobile
+npx expo start --web
+```
+
+Ça ouvre l'app dans ton navigateur par défaut. Agrandis ou réduis la fenêtre
+pour voir la présentation basculer entre mobile et ordinateur (le seuil est
+768px de large).
+
 ### Mode démo hors-ligne
 
 L'app fonctionne aussi **sans backend démarré** : l'authentification et les
@@ -84,7 +100,8 @@ mobile/     App Expo / React Native
   App.tsx               point d'entrée + navigation (state-based, sans lib externe)
   src/api/              client HTTP, endpoints typés, adaptateurs de données
   src/context/          Auth, Data, Nav (contexts React)
-  src/components/       composants partagés (Button, Card, Header, ...)
+  src/components/       composants partagés (Button, Card, Header, Sidebar ...)
+  src/hooks/            hooks partagés (détection desktop/mobile)
   src/screens/          les 24 écrans de l'application
   src/data/             données de démonstration (fallback hors-ligne)
 ```
