@@ -1,0 +1,68 @@
+export const mockCandidats = [
+{
+  id: 'c1',
+  userId: 'u1',
+  metier: 'Maçon',
+  anneesExperience: '5',
+  niveauEtudes: 'CQP',
+  competences: ['Lecture de plan', 'Coffrage', 'Ferraillage'],
+  typesTravail: ['Temps plein', 'Chantier'],
+  disponibilite: 'Immédiate',
+  salaireMinimum: '100 000 FCFA',
+  zoneDeplacement: 'Ouagadougou',
+  modeContact: 'Appel',
+  langues: ['Français', 'Mooré'],
+  scoreIA: 85,
+  experiencesStructurees: [
+  { lieu: 'Chantier ZACA', duree: '2 ans' },
+  { lieu: 'Construction Villa Ouaga 2000', duree: '3 ans' }]
+
+},
+{
+  id: 'c2',
+  userId: 'u2',
+  metier: 'Coiffeuse',
+  anneesExperience: '3',
+  niveauEtudes: 'Aucun',
+  competences: ['Tresses', 'Tissage', 'Soins'],
+  typesTravail: ['Temps plein'],
+  disponibilite: 'Dans 1 mois',
+  salaireMinimum: '50 000 FCFA',
+  zoneDeplacement: 'Bobo-Dioulasso',
+  modeContact: 'WhatsApp',
+  langues: ['Dioula', 'Français'],
+  scoreIA: 70,
+  experiencesStructurees: [{ lieu: 'Salon Beauté Bobo', duree: '3 ans' }]
+},
+{
+  id: 'c3',
+  userId: 'u3',
+  metier: 'Développeur',
+  anneesExperience: '2',
+  niveauEtudes: 'Licence',
+  competences: ['React', 'Node.js', 'Tailwind'],
+  typesTravail: ['Temps plein', 'Freelance'],
+  disponibilite: 'Immédiate',
+  salaireMinimum: '200 000 FCFA',
+  zoneDeplacement: 'Ouagadougou',
+  modeContact: 'Email',
+  langues: ['Français', 'Anglais'],
+  scoreIA: 92,
+  experiencesStructurees: [{ lieu: 'Startup Ouaga', duree: '2 ans' }]
+},
+{
+  id: 'c4',
+  userId: 'u9',
+  metier: 'Vendeuse',
+  anneesExperience: '1',
+  niveauEtudes: 'BEPC',
+  competences: ['Accueil', 'Caisse', 'Inventaire'],
+  typesTravail: ['Temps plein'],
+  disponibilite: 'Immédiate',
+  salaireMinimum: '75 000 FCFA',
+  zoneDeplacement: 'Ouagadougou',
+  modeContact: 'Appel',
+  langues: ['Français', 'Mooré'],
+  scoreIA: 65,
+  experiencesStructurees: [{ lieu: 'Boutique Rood Woko', duree: '1 an' }]
+}];
